@@ -1,4 +1,6 @@
 (sym_lib_table
   (version 7)
   (lib (name "BMI323")(type "KiCad")(uri "/Users/will/Desktop/=github/BMI323/KiCADv6/2025-10-18_01-47-52.kicad_sym")(options "")(descr ""))
+  (lib (name "flash1")(type "KiCad")(uri "/Users/will/Documents/Homework/Fall 2025/SDR/SST25VF010A_33_4C_SAE_T/KiCADv6/2025-11-01_01-26-32.kicad_sym")(options "")(descr ""))
+  (lib (name "mike")(type "KiCad")(uri "/Users/will/Documents/Homework/Fall 2025/SDR/MIC5501_3_0YM5_TR/KiCADv6/2025-11-01_01-53-29.kicad_sym")(options "")(descr ""))
 )
