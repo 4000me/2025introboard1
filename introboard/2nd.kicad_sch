@@ -514,6 +514,314 @@
 			(embedded_fonts no)
 		)
 	)
+	(global_label "UART_RTS"
+		(shape input)
+		(at 147.32 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1b86f9d7-ec18-471d-9829-1dd9d3468a5d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 159.3766 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_GND"
+		(shape input)
+		(at 147.32 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "20024457-7eae-4e23-b558-bc34d718556f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 159.8 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_TXD"
+		(shape input)
+		(at 147.32 50.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2299ccc4-7148-4bda-bced-ab71a4438b0d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 159.3766 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_RSTb"
+		(shape input)
+		(at 66.04 63.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "59ed2da8-a899-446c-9544-08971a1dc8fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.8344 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_WAKEUP"
+		(shape input)
+		(at 147.32 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "607f506f-d1c3-4ba4-bf07-7ab211377247")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 163.489 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_EPAD"
+		(shape input)
+		(at 147.32 43.18 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "851636c9-a8ca-43df-a846-94a9d2b727e6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 160.7071 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_CLK"
+		(shape input)
+		(at 66.04 45.72 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9c48e450-76b3-4e82-be97-cf83f1e23965")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.8624 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_RXD"
+		(shape input)
+		(at 147.32 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a87dbb7e-8404-4896-8f41-7c318f533dbf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 159.679 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_SUSPEND"
+		(shape input)
+		(at 147.32 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b73826ab-085a-409d-95f1-60f3a544d145")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.6985 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_RS485"
+		(shape input)
+		(at 66.04 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c835b0af-c22e-4513-9922-002ee5489417")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.3225 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_CTS"
+		(shape input)
+		(at 147.32 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d66f5559-37dc-4e3b-808e-2e3f747bea19")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 159.3766 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_TXT"
+		(shape input)
+		(at 147.32 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db39d4ac-abf5-4b79-b0a5-c1d3769654b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 159.0742 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_SUSPENDB"
+		(shape input)
+		(at 147.32 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dd800aa5-7f82-4c1b-91b7-15327129c1b7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.9685 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_RXT"
+		(shape input)
+		(at 147.32 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb3651b2-a938-41ef-b5bd-43298e4dcd3c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 159.3766 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(symbol
 		(lib_id "sumaboutausbc-usbtouart:CP2102N-A02-GQFN20")
 		(at 66.04 43.18 0)
